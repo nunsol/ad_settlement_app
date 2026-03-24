@@ -64,5 +64,5 @@ end
 # Excel processing
 gem "roo", "~> 2.10"           # Excel/CSV reading
 gem "rubyXL", "~> 3.4"         # Excel writing/modification
-gem "caxlsx", "~> 4.1"         # Excel generation (alternative)
+gem "caxlsx", "~> 4.4"         # Excel generation (alternative)
 gem "csv"                      # Required by roo
